@@ -8,6 +8,12 @@ My MacBook camera tracks my body and draws a skeleton over me in Processing. If 
 
 (That's the demo mode that plays when the camera isn't connected.)
 
+Here it is on the live camera in my room. When I'm standing it tracks me in green and the tank just sits there. Once I'm down everything goes red and it sends the tank to me.
+
+![standing](screenshots/fallguard-standing.jpg)
+
+![person down](screenshots/fallguard-person-down.jpg)
+
 ## What it does
 
 - Green skeleton when you're standing normally
